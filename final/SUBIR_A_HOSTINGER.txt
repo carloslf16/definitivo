@@ -1,0 +1,98 @@
+═══════════════════════════════════════════════════════════════
+  INSTRUCCIONES PARA SUBIR LA WEB A HOSTINGER
+═══════════════════════════════════════════════════════════════
+
+📦 ARCHIVOS A SUBIR:
+--------------------
+Sube TODOS estos archivos a la carpeta public_html de tu hosting:
+
+✓ index.html
+✓ styles.css
+✓ script.js
+✓ .htaccess (importante para evitar errores 403)
+✓ assets/ (carpeta completa con el logo)
+
+❌ NO SUBIR:
+  • serve.js (solo para Replit)
+  • README.md
+  • replit.md
+  • INSTRUCCIONES.md
+  • .gitignore
+
+
+🔧 PASOS PARA SUBIR:
+--------------------
+
+OPCIÓN 1 - Por FTP (FileZilla):
+1. Abre FileZilla
+2. Conecta con tus credenciales de Hostinger:
+   • Host: ftp.tudominio.com
+   • Usuario: tu_usuario_ftp
+   • Contraseña: tu_password_ftp
+   • Puerto: 21
+
+3. Navega a la carpeta: /public_html/
+4. Arrastra todos los archivos (excepto los de ❌ NO SUBIR)
+5. Espera a que termine la transferencia
+6. ✅ ¡Listo! Visita tu dominio
+
+
+OPCIÓN 2 - Por File Manager de Hostinger:
+1. Accede al panel de control de Hostinger
+2. Ve a "File Manager" (Administrador de archivos)
+3. Navega a /public_html/
+4. Haz clic en "Upload" (Subir)
+5. Selecciona todos los archivos a subir
+6. Espera a que termine la carga
+7. ✅ ¡Listo! Visita tu dominio
+
+
+⚙️ CONFIGURACIÓN DEL FORMULARIO:
+---------------------------------
+IMPORTANTE: El formulario NO funcionará hasta que configures Web3Forms
+
+1. Ve a: https://web3forms.com
+2. Regístrate con: administracion@revellesabogados.es
+3. Copia tu "Access Key"
+4. Edita index.html (línea 321)
+5. Reemplaza: value="TU_ACCESS_KEY_AQUI"
+   Por: value="tu_access_key_real"
+6. Guarda y vuelve a subir index.html
+
+
+🔍 VERIFICACIÓN:
+----------------
+✓ Visita tu dominio (ej: https://revellesabogados.es)
+✓ Debe cargar la web sin errores 403
+✓ Verifica que el logo se vea correctamente
+✓ Prueba el formulario (después de configurar Web3Forms)
+✓ Comprueba que funciona en móvil
+
+
+⚠️ SOLUCIÓN DE PROBLEMAS:
+--------------------------
+
+ERROR 403 Forbidden:
+→ Verifica que subiste el archivo .htaccess
+→ Los permisos de index.html deben ser 644
+→ Los permisos de las carpetas deben ser 755
+
+Formulario no envía:
+→ Configura tu Access Key de Web3Forms
+→ Verifica que pusiste tu email correcto en Web3Forms
+
+Logo no se ve:
+→ Verifica que subiste la carpeta assets/
+→ Comprueba que la ruta assets/logo/Logo-Rafa-Revelles.jpg existe
+
+
+📞 SOPORTE:
+-----------
+Si tienes problemas contacta con:
+• Soporte de Hostinger: https://www.hostinger.es/contacto
+• Web3Forms: https://web3forms.com/contact
+
+
+═══════════════════════════════════════════════════════════════
+  ¡Tu web está lista para publicarse! 🚀
+═══════════════════════════════════════════════════════════════

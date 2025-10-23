@@ -1,0 +1,60 @@
+═══════════════════════════════════════════════════
+  ARCHIVOS PARA SUBIR A HOSTINGER
+═══════════════════════════════════════════════════
+
+📋 LISTA COMPLETA (copiar tal cual):
+------------------------------------
+
+ARCHIVOS PRINCIPALES:
+✅ index.html         (43 KB - Landing IRPH completa)
+✅ styles.css         (19 KB - Estilos profesionales)
+✅ script.js          (4 KB - Funcionalidad FAQ y scroll)
+✅ .htaccess          (Previene error 403)
+
+CARPETA DE RECURSOS:
+✅ assets/            (carpeta completa)
+    └── logo/
+        └── Logo-Rafa-Revelles.jpg
+
+
+═══════════════════════════════════════════════════
+
+🚫 NO SUBIR ESTOS ARCHIVOS:
+----------------------------
+❌ serve.js                (solo para Replit)
+❌ README.md               (documentación)
+❌ replit.md               (documentación)
+❌ INSTRUCCIONES.md        (documentación)
+❌ SUBIR_A_HOSTINGER.txt   (este archivo)
+❌ LISTA_ARCHIVOS_SUBIR.txt (este archivo)
+❌ .gitignore              (configuración Git)
+
+
+═══════════════════════════════════════════════════
+
+📂 ESTRUCTURA EN HOSTINGER:
+---------------------------
+Tu hosting debe quedar así:
+
+public_html/
+├── index.html
+├── styles.css
+├── script.js
+├── .htaccess
+└── assets/
+    └── logo/
+        └── Logo-Rafa-Revelles.jpg
+
+
+═══════════════════════════════════════════════════
+
+⚡ RESUMEN RÁPIDO:
+-----------------
+1. Conecta por FTP o File Manager de Hostinger
+2. Ve a la carpeta /public_html/
+3. Sube: index.html, styles.css, script.js, .htaccess
+4. Sube la carpeta: assets/
+5. Configura Web3Forms (ver SUBIR_A_HOSTINGER.txt)
+6. ¡Listo! 🚀
+
+═══════════════════════════════════════════════════
